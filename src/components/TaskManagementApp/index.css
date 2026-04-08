@@ -1,0 +1,227 @@
+.main-container{
+    display:flex;
+    justify-content:center;
+}
+.search-container{
+    height:10px;
+    width:900px;
+    background-color: darkgray;
+    padding:10px;
+    margin:20px;
+    display:flex;
+    flex-direction: column;
+}
+.searchfilter{
+    display:flex;
+    justify-content:space-between;
+    justify-items: center;
+}
+.search-card{
+    background-color: blueviolet;
+    width:80px;
+    height:20px;
+}
+.filter{
+    border:solid;
+    border-radius:5px;
+    padding: 5px;
+}
+.cards{
+    background-color:#BDBDBD;
+    height:200px;
+    width:330px;
+    gap:10px;
+    padding:10px;
+    margin: 10px;
+    border-radius:5px;
+
+}
+.button{
+    background-color: indigo;
+    width:300px;
+    height:30px;
+    padding:5px;
+    margin:10px;
+    border-radius:5px;
+    color: aliceblue;
+}
+.button-container{
+    display:flex;
+    align-items:center;
+    justify-content:start;
+    justify-items:center;
+}
+.cards-container{
+    background-color:white;
+    height:800px;
+    width:330px;
+    padding:20px;
+     margin:10px;
+}
+.todo-container{
+    background-color: darkgrey;
+    height:850px;
+    width:350px;
+    padding:10px;
+    margin:10px;
+    border-radius:8px;
+}
+.ul-element{
+    display:flex;
+    justify-content:center;
+}
+.card-container{
+    background-color:white;
+    height:230px;
+    width:280px;
+    padding:8px;
+    margin:5px;
+    border-radius:5px;
+}
+.para{
+    background-color:burlywood;
+    color: chocolate;
+    padding:5px;
+    margin:8px;
+    height:20px;
+    width:40px;
+    border-radius:5px;
+}
+.high-para{
+    background-color:#FFCDD2;
+    color: #E53935;
+    padding:5px;
+    margin:8px;
+    height:20px;
+    width:40px;
+    border-radius:5px;
+}
+.para-container{
+    display:flex;
+    justify-content:space-between;
+    
+}
+.inprogress-container{
+    background-color: darkgrey;
+    height:850px;
+    width:350px;
+    padding:10px;
+     margin:10px;
+    border-radius:8px;
+}
+.card1-container{
+    height:200px;
+    width:300px;
+    background-color:white;
+    padding:10px;
+   margin:10px;
+    border-radius: 5px;
+
+}
+.para1-container{
+    display:flex;
+   justify-content:space-between;
+}
+.done-container{
+   background-color: darkgrey;
+    height:850px;
+    width:350px;
+    padding:10px;
+     margin:10px;
+    border-radius:8px;
+}
+.completed-container{
+    background-color:#8BC34A;
+    color:green;
+    border-radius:5px;
+    padding:10px;
+    margin:5px;
+    height:20px;
+    width:80px;
+}
+
+.taskcard-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.task-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.close-btn {
+    transform: rotate(45deg); 
+    font-size: 24px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.task-footer{
+    display:flex;
+    justify-content:space-between;
+
+}
+.back-button{
+    background-color: black;
+    border-radius: 5px;
+    padding:10px;
+    margin:10px;
+    color: white;
+}
+.assigned-deadline-container{
+    color: black;
+}
+
+.deadline-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.deadline-text {
+    cursor: pointer;
+    color:black;
+    font-weight: bold;
+}
+.calendar-dropdown {
+    position: absolute;
+    bottom: 30px; 
+    left: 0;
+    background: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 100;
+    padding: 10px;
+    width: 200px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 12px;
+}
+.calendar-today {
+    background-color: #5D5FEF;
+    color: white;
+    border-radius: 50%;
+}
